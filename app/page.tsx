@@ -32,41 +32,43 @@ export default function HomePage() {
   return (
     <>
       <div className="home-hero">
-        <header className="container home-header">
-          <Link className="logo logo--light" href="/">
-            <span className="logo-mark" aria-hidden="true" />
-            Calico
-          </Link>
-          <nav aria-label="Main" className="site-nav">
-            <ul>
-              {NAV_LINKS.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href}>{link.label}</Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <div className="mobile-menu">
-            <button
-              type="button"
-              className="mobile-menu__button"
-              aria-expanded={menuOpen}
-              aria-controls="home-menu-panel"
-              onClick={() => setMenuOpen((open) => !open)}
-            >
-              {menuOpen ? 'Close' : 'Menu'}
-            </button>
-            {menuOpen && (
-              <ul className="mobile-menu__panel" id="home-menu-panel">
+        <header className="home-header-bar">
+          <div className="container home-header">
+            <Link className="logo logo--light" href="/">
+              <span className="logo-mark" aria-hidden="true" />
+              Calico
+            </Link>
+            <nav aria-label="Main" className="site-nav">
+              <ul>
                 {NAV_LINKS.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} onClick={() => setMenuOpen(false)}>
-                      {link.label}
-                    </Link>
+                    <Link href={link.href}>{link.label}</Link>
                   </li>
                 ))}
               </ul>
-            )}
+            </nav>
+            <div className="mobile-menu">
+              <button
+                type="button"
+                className="mobile-menu__button"
+                aria-expanded={menuOpen}
+                aria-controls="home-menu-panel"
+                onClick={() => setMenuOpen((open) => !open)}
+              >
+                {menuOpen ? 'Close' : 'Menu'}
+              </button>
+              {menuOpen && (
+                <ul className="mobile-menu__panel" id="home-menu-panel">
+                  {NAV_LINKS.map((link) => (
+                    <li key={link.href}>
+                      <Link href={link.href} onClick={() => setMenuOpen(false)}>
+                        {link.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
           </div>
         </header>
 

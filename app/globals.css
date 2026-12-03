@@ -24,6 +24,13 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
@@ -176,8 +183,7 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  padding-top: 16px;
-  padding-bottom: 16px;
+  min-height: 82px;
 }
 
 .site-nav ul {
@@ -253,13 +259,16 @@ img {
   color: var(--white);
 }
 
+.home-header-bar {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
 .home-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  padding-top: 18px;
-  padding-bottom: 18px;
+  min-height: 82px;
 }
 
 .home-header .site-nav a {
