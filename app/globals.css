@@ -800,18 +800,6 @@ img {
   color: var(--white);
 }
 
-.app-sidebar__logout {
-  font: inherit;
-  font-weight: 600;
-  text-align: left;
-  padding: 8px 12px;
-  border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  background: transparent;
-  color: var(--white);
-  cursor: pointer;
-}
-
 .login {
   display: grid;
   grid-template-columns: 3fr 2fr;

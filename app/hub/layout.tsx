@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { getSession } from '@/lib/session'
-import { logOut } from '@/app/actions/session'
 
 const HUB_LINKS = [
   { href: '/hub/plan', label: 'My plan' },
@@ -38,11 +37,6 @@ export default async function HubLayout({ children }: { children: React.ReactNod
           </ul>
         </nav>
         <div className="app-sidebar__footer">
-          <form action={logOut}>
-            <button className="app-sidebar__logout" type="submit">
-              Log out
-            </button>
-          </form>
           <Link href="/">&larr; Back to the Calico website</Link>
         </div>
       </aside>

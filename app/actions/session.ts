@@ -9,9 +9,3 @@ export async function enterDemoAccount() {
   cookieStore.set(SESSION_COOKIE, 'demo', { httpOnly: true, sameSite: 'lax', path: '/' })
   redirect('/hub/plan')
 }
-
-export async function logOut() {
-  const cookieStore = await cookies()
-  cookieStore.delete(SESSION_COOKIE)
-  redirect('/')
-}
