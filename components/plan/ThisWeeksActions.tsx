@@ -1,7 +1,7 @@
 import { getThisWeeksActions } from '@/lib/calico-api'
 
 // Fetches its own data, so the plan page can show everything else
-// while this panel is still loading. See the <Suspense> in app/(app)/plan/page.tsx.
+// while this panel is still loading. See the <Suspense> in app/hub/plan/page.tsx.
 export default async function ThisWeeksActions() {
   const actions = await getThisWeeksActions()
 
